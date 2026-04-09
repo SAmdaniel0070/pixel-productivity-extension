@@ -1,0 +1,45 @@
+body {
+  font-family: 'Press Start 2P', cursive;
+  background: black;
+  color: #22c55e;
+  width: 260px;
+  padding: 10px;
+}
+
+.container {
+  text-align: center;
+}
+
+canvas {
+  background: black;
+  margin: 10px 0;
+  image-rendering: pixelated;
+}
+
+#digitalClock {
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+#date {
+  font-size: 8px;
+  margin-bottom: 10px;
+}
+
+textarea, input {
+  width: 100%;
+  background: #020617;
+  color: #22c55e;
+  border: 1px solid #22c55e;
+  margin-bottom: 8px;
+  padding: 5px;
+  font-family: inherit;
+}
+
+button {
+  width: 100%;
+  padding: 5px;
+  background: #22c55e;
+  border: none;
+  cursor: pointer;
+}
